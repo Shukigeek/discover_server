@@ -1,0 +1,8 @@
+[MESSAGES CONTROL]
+disable=
+    import-error,
+    missing-module-docstring,
+    logging-fstring-interpolation
+
+[FORMAT]
+max-line-length=120
